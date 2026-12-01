@@ -4,6 +4,12 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
+  # EnggReads refreshes its feeds every six hours (at :20); rebuild shortly after
+  # so utsv.work/reads/ picks them up. EnggReads can also trigger this directly.
+  schedule:
+    - cron: "50 */6 * * *"
+  repository_dispatch:
+    types: [enggreads-updated]
 
 permissions:
   contents: read
@@ -20,6 +26,13 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v4
+      - name: Checkout EnggReads
+        uses: actions/checkout@v4
+        with:
+          repository: singhutsav5502/EnggReads
+          path: _enggreads
+      - name: Stage EnggReads at /reads
+        run: bash scripts/stage-enggreads.sh _enggreads
       - name: Install, build, and upload site
         uses: withastro/action@v4
         env:

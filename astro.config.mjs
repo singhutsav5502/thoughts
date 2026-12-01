@@ -68,12 +68,14 @@ export default defineConfig({
 	// short link for the Wisp post
 	redirects: {
 		'/wisp': '/blog/wisp/',
+		// EnggReads used to live at singhutsav5502.github.io/EnggReads/
+		'/enggreads': '/reads/',
 	},
 	integrations: [
 		mdx(),
 		sitemap({
 			filter: (page) => !page.includes('/about'),
-			customPages: gliderUrls,
+			customPages: [...gliderUrls, `${SITE}/reads/`],
 			changefreq: 'weekly',
 			priority: 0.7,
 			lastmod: new Date(),
