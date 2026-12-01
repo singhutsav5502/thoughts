@@ -50,7 +50,7 @@ const publishedPaths = fs.existsSync(gliderDir)
 	: [];
 
 // Astro-rendered product pages that also get case repair (/Tempo/ -> /tempo/, matching the GitHub repo's spelling).
-const REPAIRED_ROUTES = ['/tempo/'];
+const REPAIRED_ROUTES = ['/tempo/', '/reads/'];
 
 // Fail the build rather than publish a repair that quietly does nothing. An
 // empty manifest means the snapshot is missing, which is the one way this page
@@ -73,6 +73,7 @@ for (const real of [...publishedPaths, ...REPAIRED_ROUTES]) {
 const CHIPS = [
 	{ label: 'Home', href: 'https://utsv.work/' },
 	{ label: 'Writing', href: 'https://utsv.work/blog/' },
+	{ label: 'Reads', href: 'https://utsv.work/reads/' },
 	{ label: 'Glider', href: 'https://utsv.work/Glider' },
 	{ label: 'Tempo', href: 'https://utsv.work/tempo/' },
 	{ label: 'Code', href: 'https://github.com/singhutsav5502' },

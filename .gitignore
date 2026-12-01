@@ -1,5 +1,9 @@
 # build output
 dist/
+
+# EnggReads, staged at build time by scripts/stage-enggreads.sh
+public/reads/
+_enggreads/
 # generated types
 .astro/
 
