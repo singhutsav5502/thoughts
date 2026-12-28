@@ -70,12 +70,14 @@ export default defineConfig({
 		'/wisp': '/blog/wisp/',
 		// EnggReads used to live at singhutsav5502.github.io/EnggReads/
 		'/enggreads': '/reads/',
+		// first published with a typo in the path
+		'/toys/world-scrribl': '/toys/world-scribbl/',
 	},
 	integrations: [
 		mdx(),
 		sitemap({
 			filter: (page) => !page.includes('/about'),
-			customPages: [...gliderUrls, `${SITE}/reads/`, `${SITE}/toys/world-scrribl/`],
+			customPages: [...gliderUrls, `${SITE}/reads/`, `${SITE}/toys/world-scribbl/`],
 			changefreq: 'weekly',
 			priority: 0.7,
 			lastmod: new Date(),
