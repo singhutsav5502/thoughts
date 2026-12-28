@@ -75,7 +75,7 @@ export default defineConfig({
 		mdx(),
 		sitemap({
 			filter: (page) => !page.includes('/about'),
-			customPages: [...gliderUrls, `${SITE}/reads/`],
+			customPages: [...gliderUrls, `${SITE}/reads/`, `${SITE}/toys/world-scrribl/`],
 			changefreq: 'weekly',
 			priority: 0.7,
 			lastmod: new Date(),
