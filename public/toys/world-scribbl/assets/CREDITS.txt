@@ -1,6 +1,8 @@
 Scribble Keep assets
 
 Textures, rocks, palms, cactus and mushrooms were made for this project.
+Sound effects were generated with ElevenLabs (https://elevenlabs.io), on its free plan, which allows non-commercial use with credit.
+The chimes are synthesised in the page.
 Tree branch skeletons were generated with ez-tree (https://github.com/dgreenheck/ez-tree), then re-clustered and baked. Its license:
 
 MIT License
